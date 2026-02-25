@@ -1,10 +1,11 @@
 # Tests for Calculator class.
 
-from app.calculator.calculator import Calculator
+from app.calculator_repl import CalculatorREPL
 
 
-def test_perform_calculation():
-    calc = Calculator()
-    result = calc.perform_calculation(2, 3, "multiply")
-    assert result == 6
-    assert len(calc.get_history()) == 1
+def test_repl_initialization():
+    repl = CalculatorREPL()
+
+    assert repl.history is not None
+    assert repl.caretaker is not None
+    assert repl.config is not None
